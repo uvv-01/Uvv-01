@@ -222,30 +222,28 @@
     <!-- Rating Section -->
     <rect x="650" y="86" width="260" height="82" rx="4" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
     <text x="662" y="104" class="stat-label">CURRENT RATING</text>
-    <text x="662" y="138" class="rating-val">240</text>
+    <text x="662" y="138" class="rating-val">1202</text>
     
     <text x="898" y="122" text-anchor="end" class="meta-val">Peak: <tspan class="meta-highlight">1202</tspan></text>
-    <text x="898" y="142" text-anchor="end" class="meta-val">Contests: <tspan class="meta-highlight">11</tspan></text>
+    <text x="898" y="142" text-anchor="end" class="meta-val">Contests: <tspan class="meta-highlight">9</tspan></text>
 
     <!-- Rating History Chart -->
     <rect x="650" y="178" width="260" height="80" rx="4" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
     <line x1="650" y1="220" x2="910" y2="220" stroke="#21262d" stroke-width="1" stroke-dasharray="2 3"/>
 <line x1="650" y1="259" x2="910" y2="259" stroke="#21262d" stroke-width="1"/>
-<path d="M 658.0 212.0 L 682.4 210.2 L 706.8 206.2 L 731.2 201.1 L 755.6 196.5 L 780.0 195.1 L 804.4 193.0 L 828.8 192.4 L 853.2 190.0 L 877.6 250.0 L 902.0 250.0 L 902.0 259 L 658.0 259 Z" fill="url(#cc-fill)" opacity="0.12"/>
-<path d="M 658.0 212.0 L 682.4 210.2 L 706.8 206.2 L 731.2 201.1 L 755.6 196.5 L 780.0 195.1 L 804.4 193.0 L 828.8 192.4 L 853.2 190.0 L 877.6 250.0 L 902.0 250.0" fill="none" stroke="#d97706" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="658.0" cy="212.0" r="1.5" fill="#d97706" opacity="0.8"/>
-<circle cx="682.4" cy="210.2" r="1.5" fill="#d97706" opacity="0.8"/>
-<circle cx="706.8" cy="206.2" r="1.5" fill="#d97706" opacity="0.8"/>
-<circle cx="731.2" cy="201.1" r="1.5" fill="#d97706" opacity="0.8"/>
-<circle cx="755.6" cy="196.5" r="1.5" fill="#d97706" opacity="0.8"/>
-<circle cx="780.0" cy="195.1" r="1.5" fill="#d97706" opacity="0.8"/>
-<circle cx="804.4" cy="193.0" r="1.5" fill="#d97706" opacity="0.8"/>
-<circle cx="828.8" cy="192.4" r="1.5" fill="#d97706" opacity="0.8"/>
-<circle cx="853.2" cy="190.0" r="2.5" fill="#f0f6fc" stroke="#d97706" stroke-width="1.25"/>
-<circle cx="877.6" cy="250.0" r="1.5" fill="#d97706" opacity="0.8"/>
-<circle cx="902.0" cy="250.0" r="2.5" fill="#f0f6fc" stroke="#d97706" stroke-width="1.25"/>
+<path d="M 658.0 250.0 L 688.5 245.1 L 719.0 234.0 L 749.5 220.3 L 780.0 207.8 L 810.5 203.9 L 841.0 198.2 L 871.5 196.5 L 902.0 190.0 L 902.0 259 L 658.0 259 Z" fill="url(#cc-fill)" opacity="0.12"/>
+<path d="M 658.0 250.0 L 688.5 245.1 L 719.0 234.0 L 749.5 220.3 L 780.0 207.8 L 810.5 203.9 L 841.0 198.2 L 871.5 196.5 L 902.0 190.0" fill="none" stroke="#d97706" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="658.0" cy="250.0" r="1.5" fill="#d97706" opacity="0.8"/>
+<circle cx="688.5" cy="245.1" r="1.5" fill="#d97706" opacity="0.8"/>
+<circle cx="719.0" cy="234.0" r="1.5" fill="#d97706" opacity="0.8"/>
+<circle cx="749.5" cy="220.3" r="1.5" fill="#d97706" opacity="0.8"/>
+<circle cx="780.0" cy="207.8" r="1.5" fill="#d97706" opacity="0.8"/>
+<circle cx="810.5" cy="203.9" r="1.5" fill="#d97706" opacity="0.8"/>
+<circle cx="841.0" cy="198.2" r="1.5" fill="#d97706" opacity="0.8"/>
+<circle cx="871.5" cy="196.5" r="1.5" fill="#d97706" opacity="0.8"/>
+<circle cx="902.0" cy="190.0" r="2.5" fill="#f0f6fc" stroke="#d97706" stroke-width="1.25"/>
 <text x="656" y="191" fill="#6e7681" font-size="8.5" font-family="Consolas, monospace">PEAK 1202</text>
-<text x="904" y="255" text-anchor="end" fill="#6e7681" font-size="8.5" font-family="Consolas, monospace">MIN 240</text>
+<text x="904" y="255" text-anchor="end" fill="#6e7681" font-size="8.5" font-family="Consolas, monospace">MIN 849</text>
 
     <!-- Problems Solved Block (Clearly Highlighted) -->
     <g transform="translate(650, 268)">
@@ -259,7 +257,7 @@
       <g transform="translate(14, 52)">
         <text x="0" y="14" class="meta-val">Division: <tspan class="meta-highlight">Div 4</tspan></text>
         <text x="0" y="34" class="meta-val">Star Rating: <tspan class="meta-highlight">1★</tspan></text>
-        <text x="0" y="54" class="meta-val">Logged Contests: <tspan class="meta-highlight">11 Contests</tspan></text>
+        <text x="0" y="54" class="meta-val">Logged Contests: <tspan class="meta-highlight">9 Contests</tspan></text>
       </g>
     </g>
   </g>
